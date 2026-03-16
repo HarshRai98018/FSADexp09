@@ -1,0 +1,64 @@
+{
+  "info": {
+    "name": "Student Exception MySQL API",
+    "_postman_id": "23663328-408d-48b7-b8ad-4225f26885e9",
+    "description": "Valid and invalid student id testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Valid Student ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/student/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "student",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Invalid Student ID (Not Found)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/student/999",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "student",
+            "999"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Invalid Input Format (Text)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/student/abc",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "student",
+            "abc"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8083"
+    }
+  ]
+}

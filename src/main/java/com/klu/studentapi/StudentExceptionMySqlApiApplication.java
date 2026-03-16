@@ -1,0 +1,12 @@
+package com.klu.studentapi;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class StudentExceptionMySqlApiApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(StudentExceptionMySqlApiApplication.class, args);
+    }
+}
